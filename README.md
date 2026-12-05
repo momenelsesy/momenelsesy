@@ -2,7 +2,7 @@
 
 **Software Engineer | Flutter, Firebase, web.** I build cross-platform apps end to end, from requirement analysis and data design to release.
 
-[Portfolio with screenshots of every project](https://momenelsesy.github.io/) | [LinkedIn](https://www.linkedin.com/in/momen-elsisi) | momenelsesyy@gmail.com
+[Portfolio with screenshots of every project](https://momenelsesy.github.io/) | [LinkedIn](https://www.linkedin.com/in/momen-elsisi) | momenelsesesy@gmail.com
 
 **What I am building:** Motaba'a, a management platform for Arabic tutoring centres. A teacher app, a parent app and a web version on one Firebase backend: QR attendance, fees and subscriptions, exams and grades, PDF reports, and parent notifications.
 
