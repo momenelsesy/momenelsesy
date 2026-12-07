@@ -4,7 +4,7 @@
 
 [Portfolio with screenshots of every project](https://momenelsesy.github.io/) | [LinkedIn](https://www.linkedin.com/in/momen-elsisi) | momenelsesyy@gmail.com
 
-**What I am building:** Motaba'a, a management platform for Arabic tutoring centres. A teacher app, a parent app and a web version on one Firebase backend: QR attendance, fees and subscriptions, exams and grades, PDF reports, and parent notifications.
+**What I am building:** Motaba'a, a management platform for Arabic tutoring centres. A teacher app, a parent app and a web version on one Firebase backend: QR attendance, fees and subscriptions, exams and grades, PDF reports, and parent notifications. [Screens](https://momenelsesy.github.io/#motabaa) | [Repo](https://github.com/momenelsesy/motabaa-showcase)
 
 **Projects**
 
